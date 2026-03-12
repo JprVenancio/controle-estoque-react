@@ -1,16 +1,55 @@
-# React + Vite
+Sistema de Controle de Estoque;
+Aplicação web desenvolvida em React para gerenciamento de produtos em estoque;
+O sistema permite cadastrar, editar, remover e visualizar produtos, além de acompanhar estatísticas do estoque através de um dashboard simples;
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+Funcionalidades;
+- Cadastro de produtos;
+- Edição de produtos;
+- Remoção de produtos;
+- Busca por nome ou categoria;
+- Filtro por categoria;
+- Ordenação por nome, preço ou quantidade;
+- Dashboard com resumo do estoque;
+- Indicador de estoque baixo;
+- Exportação de dados em CSV;
+- Tema Dark / Light;
+- Modal de confirmação personalizado;
+- Persistência de dados com LocalStorage;
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+Tecnologias utilizadas;
+- React;
+- JavaScript;
+- Vite;
+- HTML;
+- CSS;
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+Estrutura do projeto;
+src;
+├ components;
+│ ├ FormularioProduto.jsx;
+│ ├ TabelaProdutos.jsx;
+│ └ DashboardEstoque.jsx;
+├ App.jsx;
+└ main.jsx;
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+Objetivo;
+Este projeto foi desenvolvido para praticar conceitos de;
+- Componentização em React;
+- Gerenciamento de estado;
+- Manipulação de dados;
+- Criação de interfaces interativas;
+- Estruturação de aplicações front-end;
+
+---
+
+Autor;
+
+Mim João Pedro;
